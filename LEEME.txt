@@ -1,0 +1,40 @@
+Gestion All-In-One
+==================
+Reunificacion de prueba del stack completo en un solo PC.
+Tambien sirve para un negocio pequeno: servidor local, clientes
+de almacen/campa/operarios y conexion opt-in a SAP.
+
+No usa Docker. PostgreSQL vive en esta carpeta.
+
+COMO ABRIR
+1) Iniciar Servidor.bat
+   Primero PostgreSQL. Cuando acepta conexiones, abre Logi Compass.
+2) Cliente Logi.bat
+3) Cliente Productos.bat
+4) Cliente Vehiculos.bat
+5) Cliente Operarios.bat
+
+Los tres clientes de nave apuntan a http://127.0.0.1:5088
+
+Inicio de sesion (laboratorio, cambialo despues)
+  Usuario:  admin
+  Password: AdminLocalDev2026!
+
+SAP
+  Desactivado por defecto.
+  Edita logi\Servidor\appsettings.json seccion Sap
+  (Enabled, BaseUrl, usuario/token) y reinicia el servidor.
+  En el cliente: Sistema -> Integraciones SAP
+
+APIs, solo en este PC
+  5088  interno (Scalar: http://127.0.0.1:5088/scalar)
+  5089  portal
+
+Requisitos
+  .NET 10 (Logi) y .NET 8 Desktop (clientes)
+  empg:  dotnet tool install -g empg
+
+Si el puerto 5432 esta ocupado, cierra el otro PostgreSQL
+y vuelve a abrir Iniciar Servidor.bat.
+
+Detalle: README.md

@@ -1,0 +1,1 @@
+C:/Users/jose1/Desktop/Gestion-All-In.One/postgres/bin/postgres.exe "-D" "C:/Users/jose1/Desktop/Gestion-All-In.One/postgres/data" "-F" "-p" "5432" "-c" "fsync=on" "-c" "synchronous_commit=on" "-c" "full_page_writes=on" "-c" "listen_addresses=127.0.0.1"

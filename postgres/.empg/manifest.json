@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "adopted": true,
+  "postgresVersion": "17.11",
+  "cacheDirectory": ".empg\\cache",
+  "extensions": [],
+  "clusters": [
+    {
+      "id": "aaalogistics",
+      "dataDirectory": "data",
+      "host": "localhost",
+      "listenAddresses": "127.0.0.1",
+      "durable": true,
+      "port": 5432,
+      "superuser": "postgres",
+      "encoding": "UTF-8",
+      "locale": "C",
+      "parameters": {}
+    }
+  ]
+}

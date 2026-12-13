@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AAALogistics.Portal/1.0.0": {
+        "dependencies": {
+          "AAALogistics.Contracts": "1.0.0"
+        },
+        "runtime": {
+          "AAALogistics.Portal.dll": {}
+        }
+      },
+      "AAALogistics.Contracts/1.0.0": {
+        "runtime": {
+          "AAALogistics.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AAALogistics.Portal/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AAALogistics.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# IDE / agente (no subir)
+.cursor/
+.idea/
+*.plan.md
+*.user
+*.suo
+.vs/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.lnk
+
+# Claves y estado local del Host (se regeneran al arrancar)
+logi/Servidor/Data/
+
+# Runtimes que no son Windows (este paquete es PC Windows)
+**/runtimes/linux*/
+**/runtimes/osx*/
+**/runtimes/osx-*/
+**/runtimes/unix/
+**/runtimes/browser*/
+
+# Secretos
+.env
+.env.*
+**/appsettings.Local.json

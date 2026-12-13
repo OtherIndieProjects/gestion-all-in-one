@@ -1,0 +1,22 @@
+﻿Logi Compass
+============
+Paquete Windows listo para usar (misma solucion, compilada).
+
+USO (modo prueba)
+1) PostgreSQL en 127.0.0.1:5432, base aaalogistics,
+   usuario aaa_app / password aaa_dev_only_change_me
+   (desde el repo: deploy/.env.example + docker compose)
+2) Iniciar Servidor.bat
+3) Iniciar Cliente.bat
+4) Guia usuario: docs\Guia-Logi-Compass.pdf
+5) Guia API: docs\Guia-API-Logi-Compass.pdf
+   OpenAPI/Scalar: http://127.0.0.1:5088/scalar
+
+Credenciales de laboratorio (cambielas despues)
+  Usuario:  admin
+  Password: AdminLocalDev2026!
+
+El primer arranque crea ese administrador solo.
+Estas claves son de prueba publica, no de produccion.
+
+APIs: 5088 interno / 5089 portal (solo 127.0.0.1)
