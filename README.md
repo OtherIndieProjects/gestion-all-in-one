@@ -9,6 +9,10 @@ Paquete Windows que reúne en un solo sitio lo necesario para probar y trabajar 
 - **PostgreSQL embebido** (sin Docker)
 - **APK Android** de los tres almacenes (y Logi Compass Mobile cuando esté en `android/`)
 
+![Inicio de Studio](docs/presentacion/logi-inicio.png)
+
+Presentación con capturas de cada programa: [`docs/presentacion.md`](docs/presentacion.md).
+
 Es una reunificación de prueba del stack completo. También sirve como instalación de un solo PC para un negocio pequeño: arrancas el servidor, abres los clientes y empiezas a operar. Si tu empresa ya usa SAP, Logi Compass puede conectarse por OData (opt-in) para materiales y entregas.
 
 Los programas fuente viven en repositorios aparte:
