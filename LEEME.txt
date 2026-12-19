@@ -30,9 +30,18 @@ APIs, solo en este PC
   5088  interno (Scalar: http://127.0.0.1:5088/scalar)
   5089  portal
 
+Android
+  Instale las APK de android\ (almacenes y Logi si esta incluida).
+  En red local use la IP del PC y puerto 5088.
+
 Requisitos
   .NET 10 (Logi) y .NET 8 Desktop (clientes)
   empg:  dotnet tool install -g empg
+
+VPS / Production
+  Edite puesto-servidor.json -> AspNetCoreEnvironment: Production
+  y logi\Servidor\appsettings.Production.json (plantilla .example).
+  Guia: repositorio logi-compass docs\es\despliegue-vps.md
 
 Si el puerto 5432 esta ocupado, cierra el otro PostgreSQL
 y vuelve a abrir Iniciar Servidor.bat.

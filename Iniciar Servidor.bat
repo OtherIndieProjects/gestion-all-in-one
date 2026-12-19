@@ -4,10 +4,15 @@ cd /d "%~dp0"
 title Servidor Logi
 set "EMPG=%USERPROFILE%\.dotnet\tools\empg.exe"
 set "PG=%~dp0postgres"
+set "ASPNETCORE_ENVIRONMENT=Development"
+if exist "%~dp0puesto-servidor.json" (
+  for /f "usebackq delims=" %%E in (`powershell -NoProfile -Command "try { (Get-Content '%~dp0puesto-servidor.json' -Raw | ConvertFrom-Json).AspNetCoreEnvironment } catch { 'Development' }"`) do set "ASPNETCORE_ENVIRONMENT=%%E"
+)
 
 if not exist "%EMPG%" (
   echo No se encuentra empg en %USERPROFILE%\.dotnet\tools\empg.exe
-  echo Esta demostracion arranca PostgreSQL en local. No usa Docker.
+  echo Instale:  dotnet tool install -g empg
+  echo Este paquete arranca PostgreSQL en local. No usa Docker.
   pause
   exit /b 1
 )
@@ -30,7 +35,7 @@ if errorlevel 1 (
 )
 
 echo PostgreSQL acepta conexiones.
-echo [2/2] Arrancando Logi Compass...
+echo [2/2] Arrancando Logi Compass (entorno %ASPNETCORE_ENVIRONMENT%)...
 
 powershell -NoProfile -Command "try { $c = New-Object System.Net.Sockets.TcpClient; $c.Connect('127.0.0.1',5088); $c.Close(); exit 0 } catch { exit 1 }"
 if not errorlevel 1 (
@@ -40,9 +45,16 @@ if not errorlevel 1 (
   exit /b 0
 )
 
-set ASPNETCORE_ENVIRONMENT=Development
 cd /d "%~dp0logi\Servidor"
-AAALogistics.Server.exe
+if exist "LogiCompass.Server.exe" (
+  LogiCompass.Server.exe
+) else if exist "LogiServer.exe" (
+  LogiServer.exe
+) else if exist "AAALogistics.Server.exe" (
+  AAALogistics.Server.exe
+) else (
+  dotnet LogiCompass.Server.dll
+)
 echo.
 echo El servidor se ha cerrado.
 pause

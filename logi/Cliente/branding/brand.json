@@ -1,8 +1,8 @@
 {
-  "applicationName": "AAA Logistics Studio",
-  "shortName": "AAA Logistics Studio",
-  "companyName": "AAA Logistics Studio",
-  "tagline": "Logi Compass — brújula logística dentro del studio",
+  "applicationName": "LogiCompass",
+  "shortName": "LogiCompass",
+  "companyName": "LogiCompass",
+  "tagline": "Brújula logística de oficina",
   "logo": {
     "light": "logo.svg",
     "dark": "logo-dark.svg",

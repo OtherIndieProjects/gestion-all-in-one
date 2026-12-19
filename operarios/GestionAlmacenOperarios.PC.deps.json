@@ -6,7 +6,7 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v8.0": {
-      "GestionAlmacenOperarios.PC/1.0.0": {
+      "GestionAlmacenOperarios.PC/1.1.0": {
         "dependencies": {
           "GestionAlmacenOperarios.Shared": "1.0.0",
           "System.IO.Ports": "8.0.0"
@@ -272,7 +272,7 @@
     }
   },
   "libraries": {
-    "GestionAlmacenOperarios.PC/1.0.0": {
+    "GestionAlmacenOperarios.PC/1.1.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
