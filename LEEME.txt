@@ -1,49 +1,54 @@
 Gestion All-In-One
 ==================
-Reunificacion de prueba del stack completo en un solo PC.
-Tambien sirve para un negocio pequeno: servidor local, clientes
-de almacen/campa/operarios y conexion opt-in a SAP.
+
+Paquete para tener en un solo PC el servidor de Logi Compass
+y los puestos de productos, vehiculos y operarios.
+Sirve para probar el conjunto y para un negocio pequeno.
+
+Cada programa es independiente. Los puestos se hablan
+solo a traves de Logi Compass.
 
 No usa Docker. PostgreSQL vive en esta carpeta.
 
 COMO ABRIR
 1) Iniciar Servidor.bat
    Primero PostgreSQL. Cuando acepta conexiones, abre Logi Compass.
+   En la consola vera que el servidor esta en marcha.
 2) Cliente Logi.bat
 3) Cliente Productos.bat
 4) Cliente Vehiculos.bat
 5) Cliente Operarios.bat
 
-Los tres clientes de nave apuntan a http://127.0.0.1:5088
+Los tres puestos apuntan a http://127.0.0.1:5088
 
-Inicio de sesion (laboratorio, cambialo despues)
+Inicio de sesion de prueba. Cambielo despues.
   Usuario:  admin
   Password: AdminLocalDev2026!
 
 SAP
-  Desactivado por defecto.
-  Edita logi\Servidor\appsettings.json seccion Sap
-  (Enabled, BaseUrl, usuario/token) y reinicia el servidor.
-  En el cliente: Sistema -> Integraciones SAP
+  Viene apagado.
+  Edite logi\Servidor\appsettings.json, seccion Sap,
+  y reinicie el servidor.
+  En Studio: Sistema -> Integraciones SAP
 
-APIs, solo en este PC
-  5088  interno (Scalar: http://127.0.0.1:5088/scalar)
+Puertos, solo en este PC
+  5088  API interna
   5089  portal
 
 Android
-  Instale las APK de android\ (almacenes y Logi si esta incluida).
-  En red local use la IP del PC y puerto 5088.
+  Instale las APK de android\.
+  En red local use la IP del PC y el puerto 5088.
 
 Requisitos
-  .NET 10 (Logi) y .NET 8 Desktop (clientes)
+  .NET 10 para Logi Compass
+  .NET 8 Desktop para los tres puestos
   empg:  dotnet tool install -g empg
 
-VPS / Production
-  Edite puesto-servidor.json -> AspNetCoreEnvironment: Production
-  y logi\Servidor\appsettings.Production.json (plantilla .example).
-  Guia: repositorio logi-compass docs\es\despliegue-vps.md
+Otra maquina
+  Edite puesto-servidor.json y appsettings.Production.json.
+  Guia: repositorio logi-compass, docs\es\despliegue-vps.md
 
-Si el puerto 5432 esta ocupado, cierra el otro PostgreSQL
-y vuelve a abrir Iniciar Servidor.bat.
+Si el puerto 5432 esta ocupado, cierre el otro PostgreSQL
+y vuelva a abrir Iniciar Servidor.bat.
 
 Detalle: README.md

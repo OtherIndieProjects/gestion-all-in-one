@@ -1,22 +1,25 @@
 ﻿Logi Compass
 ============
-Paquete Windows listo para usar (misma solucion, compilada).
+Servidor y cliente de la oficina, ya compilados.
 
-USO (modo prueba)
-1) PostgreSQL en 127.0.0.1:5432, base aaalogistics,
-   usuario aaa_app / password aaa_dev_only_change_me
-   (desde el repo: deploy/.env.example + docker compose)
-2) Iniciar Servidor.bat
-3) Iniciar Cliente.bat
-4) Guia usuario: docs\Guia-Logi-Compass.pdf
-5) Guia API: docs\Guia-API-Logi-Compass.pdf
-   OpenAPI/Scalar: http://127.0.0.1:5088/scalar
+USO DE PRUEBA
+1) Abra Iniciar Servidor.bat en la carpeta del paquete.
+   PostgreSQL tiene que aceptar conexiones en 127.0.0.1:5432.
+2) Abra Cliente Logi.bat
+3) Entre con la cuenta de prueba.
+4) Guia de uso: docs\Guia-Logi-Compass.pdf
+5) Guia de la API: docs\Guia-API-Logi-Compass.pdf
+   Consulta de la API: http://127.0.0.1:5088/scalar
 
-Credenciales de laboratorio (cambielas despues)
+Cuenta de prueba. Cambiela despues.
   Usuario:  admin
   Password: AdminLocalDev2026!
 
-El primer arranque crea ese administrador solo.
-Estas claves son de prueba publica, no de produccion.
+Base de datos de prueba
+  usuario aaa_app
+  password aaa_dev_only_change_me
 
-APIs: 5088 interno / 5089 portal (solo 127.0.0.1)
+El primer arranque crea el administrador.
+Estas cuentas son de prueba, no de una instalacion real.
+
+Puertos: 5088 API interna, 5089 portal. En este PC escuchan en 127.0.0.1.
